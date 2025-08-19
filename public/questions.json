@@ -1,0 +1,64 @@
+{
+  "questions": [
+    {
+      "question": "What is React mainly used for?",
+      "options": ["Database handling", "Building user interfaces", "Server management", "Styling websites"],
+      "correctOption": 1,
+      "points": 10
+    },
+    {
+      "question": "Which company created React?",
+      "options": ["Google", "Facebook", "Microsoft", "Amazon"],
+      "correctOption": 1,
+      "points": 10
+    },
+    {
+      "question": "What are React apps built from?",
+      "options": ["Components", "Packages", "Modules", "Files"],
+      "correctOption": 0,
+      "points": 10
+    },
+    {
+      "question": "Which syntax looks like HTML but is used in React?",
+      "options": ["ES6", "JSX", "JSON", "Babel"],
+      "correctOption": 1,
+      "points": 10
+    },
+    {
+      "question": "How does data flow in React by default?",
+      "options": ["Child to Parent", "Both ways", "Parent to Child", "Randomly"],
+      "correctOption": 2,
+      "points": 10
+    },
+    {
+      "question": "Which is used to send data to a child component?",
+      "options": ["Props", "State", "Functions", "Context"],
+      "correctOption": 0,
+      "points": 10
+    },
+    {
+      "question": "Which hook is used to add state in a function component?",
+      "options": ["useEffect", "useState", "useRef", "useContext"],
+      "correctOption": 1,
+      "points": 10
+    },
+    {
+      "question": "Which hook is used to run code when a component loads?",
+      "options": ["useRef", "useState", "useEffect", "useReducer"],
+      "correctOption": 2,
+      "points": 10
+    },
+    {
+      "question": "What causes a React component to re-render?",
+      "options": ["Updating state", "Writing CSS", "Adding comments", "Importing files"],
+      "correctOption": 0,
+      "points": 10
+    },
+    {
+      "question": "What is the default port for React apps?",
+      "options": ["8080", "5000", "3000", "4000"],
+      "correctOption": 2,
+      "points": 10
+    }
+  ]
+}
